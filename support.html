@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — VoiceSpark</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span>VoiceSpark</span></a>
+      <div class="nav-right">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <select class="lang-switch" id="langSwitch" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="zh-Hans">简体中文</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="doc-card">
+      <h1 data-i18n="title">Support & Help</h1>
+      <p class="meta"><span data-i18n="contactLead">Need help or have feedback? Email us directly:</span> <a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a></p>
+
+      <h2 data-i18n="q1">How do I restore my Lifetime Pro purchase or use Family Sharing?</h2>
+      <p data-i18n="a1">Open VoiceSpark → Settings → tap the Pro card → tap "Restore Purchases". Lifetime Pro supports Apple Family Sharing automatically for everyone in your iCloud Family group.</p>
+
+      <h2 data-i18n="q2">How do I set up instant recording from Action Button or Lock Screen?</h2>
+      <p data-i18n="a2">For Action Button: go to iOS Settings → Action Button → Shortcut → select "Quick Record" under VoiceSpark. You can also add the VoiceSpark control to Control Center or Lock Screen.</p>
+
+      <h2 data-i18n="q3">How do I export my journals and audio notes?</h2>
+      <p data-i18n="a3">Go to Settings → Data & Backup to export all your sparks, diaries, and idea trees as Markdown (.md) or JSON (.json) files anytime for free.</p>
+
+      <h2 data-i18n="q4">Can I use VoiceSpark without configuring an API key?</h2>
+      <p data-i18n="a4">Yes. VoiceSpark works 100% offline out of the box. You can also copy your daily sparks to ChatGPT, Gemini, Claude, or DeepSeek manually without entering any API key.</p>
+    </main>
+
+    <footer>
+      <span>© 2026 VoiceSpark</span>
+      <div><a href="index.html" data-i18n="navHome">Home</a><a href="privacy.html" data-i18n="navPrivacy">Privacy</a></div>
+    </footer>
+  </div>
+
+  <script>
+    const T = {
+      en: {
+        navHome: "Home", navPrivacy: "Privacy", title: "Support & Help",
+        contactLead: "Need help or have feedback? Email us directly:",
+        q1: "How do I restore my Lifetime Pro purchase or use Family Sharing?",
+        a1: "Open VoiceSpark → Settings → tap the Pro card → tap \"Restore Purchases\". Lifetime Pro supports Apple Family Sharing automatically for everyone in your iCloud Family group.",
+        q2: "How do I set up instant recording from Action Button or Lock Screen?",
+        a2: "For Action Button: go to iOS Settings → Action Button → Shortcut → select \"Quick Record\" under VoiceSpark. You can also add the VoiceSpark control to Control Center or Lock Screen.",
+        q3: "How do I export my journals and audio notes?",
+        a3: "Go to Settings → Data & Backup to export all your sparks, diaries, and idea trees as Markdown (.md) or JSON (.json) files anytime for free.",
+        q4: "Can I use VoiceSpark without configuring an API key?",
+        a4: "Yes. VoiceSpark works 100% offline out of the box. You can also copy your daily sparks to ChatGPT, Gemini, Claude, or DeepSeek manually without entering any API key."
+      },
+      ja: {
+        navHome: "ホーム", navPrivacy: "プライバシー", title: "サポート・ヘルプ",
+        contactLead: "ご質問やご要望はメールでお気軽にご連絡ください：",
+        q1: "買い切りProの復元やファミリー共有はどうすればいいですか？",
+        a1: "アプリ内の「設定」→ Proカード →「購入を復元」をタップしてください。Appleファミリー共有に対応しており、ご家族も追加料金なしでご利用いただけます。",
+        q2: "アクションボタンやロック画面からすぐ録音するには？",
+        a2: "iOSの「設定」→「アクションボタン」→「ショートカット」からVoiceSparkのクイック録音を選択してください。コントロールセンターやロック画面にも追加可能です。",
+        q3: "日記やメモを書き出す方法は？",
+        a3: "「設定」→「データとバックアップ」から、Markdown (.md) または JSON (.json) 形式でいつでも無料で一括書き出しできます。",
+        q4: "APIキーを設定せずに使えますか？",
+        a4: "はい。完全オフラインでそのまま利用でき、ChatGPTやGemini等への手動コピー整理もキー不要で使えます。"
+      },
+      ko: {
+        navHome: "홈", navPrivacy: "개인정보 처리방침", title: "고객 지원 및 도움말",
+        contactLead: "도움이 필요하거나 의견이 있으시면 이메일로 연락해 주세요:",
+        q1: "평생 소장 Pro 복원 및 가족 공유는 어떻게 사용하나요?",
+        a1: "VoiceSpark → 설정 → Pro 카드 → '구매 복원'을 탭하세요. Apple 가족 공유를 지원하므로 iCloud 가족 구성원 모두 이용할 수 있습니다.",
+        q2: "동작 버튼이나 잠금 화면에서 바로 녹음하려면 어떻게 설정하나요?",
+        a2: "iOS 설정 → 동작 버튼 → 단축어에서 VoiceSpark의 빠른 녹음을 선택하세요. 제어 센터나 잠금 화면에도 추가할 수 있습니다.",
+        q3: "일기와 음성 메모를 어떻게 내보내나요?",
+        a3: "설정 → 데이터 및 백업에서 언제든 무료로 Markdown(.md) 또는 JSON(.json) 파일로 내보낼 수 있습니다.",
+        q4: "API 키를 설정하지 않고도 사용할 수 있나요?",
+        a4: "네. 100% 오프라인으로 바로 사용할 수 있으며, API 키 없이도 ChatGPT, Gemini, Claude 등으로 복사해 정리할 수 있습니다."
+      },
+      "zh-Hant": {
+        navHome: "首頁", navPrivacy: "隱私政策", title: "技術支援與幫助",
+        contactLead: "有任何問題或建議，歡迎直接來信：",
+        q1: "如何恢復終身 Pro 購買或使用家人共享？",
+        a1: "開啟 VoiceSpark → 設定 → 點擊 Pro 卡片 → 點擊「恢復購買」。終身 Pro 支援 Apple 家人共享，iCloud 家庭成員皆可直接使用。",
+        q2: "如何設定動作按鈕或鎖定畫面秒開錄？",
+        a2: "前往 iOS 設定 → 動作按鈕 → 捷徑 → 選擇 VoiceSpark 快速錄音；也可以直接將控制項加入控制中心或鎖定畫面。",
+        q3: "如何匯出我的日記與語音閃念？",
+        a3: "前往「設定 → 資料與備份」，隨時可免費一鍵匯出 Markdown (.md) 或 JSON (.json) 備份檔。",
+        q4: "不設定 API 金鑰也能正常使用嗎？",
+        a4: "可以。VoiceSpark 開箱即 100% 離線可用，也支援免配置一鍵複製到 ChatGPT、Gemini、Claude 等外部 AI 整理。"
+      },
+      "zh-Hans": {
+        navHome: "首页", navPrivacy: "隐私政策", title: "技术支持与帮助",
+        contactLead: "有任何问题或建议，欢迎直接发邮件：",
+        q1: "如何恢复终身 Pro 购买或使用家人共享？",
+        a1: "打开 VoiceSpark → 设置 → 点击 Pro 卡片 → 点击「恢复购买」。终身 Pro 支持 Apple 家人共享，iCloud 家庭成员均可直接使用。",
+        q2: "如何设置操作按钮或锁屏秒开录？",
+        a2: "前往 iOS 设置 → 操作按钮 → 快捷指令 → 选择 VoiceSpark 快速录音；也可以直接将控件添加到控制中心或锁屏。",
+        q3: "如何导出我的日记与语音闪念？",
+        a3: "前往「设置 → 数据与备份」，随时可免费一键导出 Markdown (.md) 或 JSON (.json) 备份文件。",
+        q4: "不配置 API 密钥也能正常使用吗？",
+        a4: "可以。VoiceSpark 开箱即 100% 离线可用，也支持免配置一键复制到 ChatGPT、Gemini、Claude 等外部 AI 整理。"
+      }
+    };
+
+    function detectLang() {
+      const u = new URLSearchParams(location.search).get("lang");
+      if (u && T[u]) return u;
+      const s = localStorage.getItem("vs_lang");
+      if (s && T[s]) return s;
+      const n = (navigator.language || "en").toLowerCase();
+      if (n.startsWith("ja")) return "ja";
+      if (n.startsWith("ko")) return "ko";
+      if (n.startsWith("zh-tw") || n.startsWith("zh-hk") || n.startsWith("zh-hant")) return "zh-Hant";
+      if (n.startsWith("zh")) return "zh-Hans";
+      return "en";
+    }
+    function applyLang(l) {
+      const d = T[l] || T.en;
+      document.documentElement.lang = l;
+      document.querySelectorAll("[data-i18n]").forEach(el => { const k = el.getAttribute("data-i18n"); if (d[k]) el.textContent = d[k]; });
+      document.getElementById("langSwitch").value = l;
+      localStorage.setItem("vs_lang", l);
+    }
+    document.getElementById("langSwitch").addEventListener("change", e => applyLang(e.target.value));
+    applyLang(detectLang());
+  </script>
+</body>
+</html>

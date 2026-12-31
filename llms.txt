@@ -1,0 +1,22 @@
+# VoiceSpark
+
+> 100% offline, privacy-first iOS voice journal with on-device transcription, BYO-AI distillation (daily diary + growing Idea Tree), and one-time lifetime pricing.
+
+## Overview
+VoiceSpark is an iPhone app built for inward reflection and long-term thinking. Unlike cloud-based voice note apps that charge recurring annual subscriptions, VoiceSpark runs 100% offline using Apple's on-device speech engine and gives users full ownership of their audio and text.
+
+## Key Features
+- **100% Offline Capture & Transcription**: Powered by Apple on-device speech recognition. Instant launch via Action Button, Control Center, Lock Screen, and Widgets. Includes background recording protection and crash recovery.
+- **Dual-Track AI Distillation (BYO-AI)**: Copy daily sparks to ChatGPT, Gemini, Claude, or DeepSeek with one tap, or optionally connect your own API key (BYOK, stored locally in iOS Keychain). Distills casual speech into a structured Daily Voice Journal and a growing Idea Tree (Seed -> Sprout -> Tree).
+- **Privacy & Data Ownership**: Zero accounts, zero cloud servers, zero tracking. Includes local reversible privacy redaction (masks real names/sensitive terms before AI cleanup and restores locally) and one-tap Markdown (.md) / JSON export.
+- **Offline Weekly Report & Widgets**: Lock Screen and Home Screen warm-paper widgets (`SparkEchoWidget`) plus 100% offline Weekly Report & Share Cards.
+
+## Pricing
+- **Free Forever**: Unlimited offline recording, on-device transcription, full-text copy, Markdown/JSON export, and 5 free AI distillation experiences.
+- **Lifetime Pro (One-time Purchase)**: Unlocks unlimited AI workflows, advanced thinking lenses, privacy redaction dictionary, external audio import, and watermark-free share cards. Supports Apple Family Sharing. Zero subscriptions.
+
+## Links
+- Website: https://<your-github-username>.github.io/voicespark/
+- Privacy Policy: https://<your-github-username>.github.io/voicespark/privacy.html
+- Support: https://<your-github-username>.github.io/voicespark/support.html
+- Contact: startfrom2026@163.com

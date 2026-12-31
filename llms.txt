@@ -16,7 +16,7 @@ VoiceSpark is an iPhone app built for inward reflection and long-term thinking. 
 - **Lifetime Pro (One-time Purchase)**: Unlocks unlimited AI workflows, advanced thinking lenses, privacy redaction dictionary, external audio import, and watermark-free share cards. Supports Apple Family Sharing. Zero subscriptions.
 
 ## Links
-- Website: https://<your-github-username>.github.io/voicespark/
-- Privacy Policy: https://<your-github-username>.github.io/voicespark/privacy.html
-- Support: https://<your-github-username>.github.io/voicespark/support.html
+- Website: https://wangyang1119.github.io/voiceSpark-support/
+- Privacy Policy: https://wangyang1119.github.io/voiceSpark-support/privacy.html
+- Support: https://wangyang1119.github.io/voiceSpark-support/support.html
 - Contact: startfrom2026@163.com
